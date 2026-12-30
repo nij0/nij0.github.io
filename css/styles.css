@@ -61,6 +61,44 @@ main > .tagline {
 	padding: 10px;
 }
 
+.projects {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 40rem;
+	margin: 1.75rem auto;
+	padding: 1.25rem;
+	border-radius: 0.5rem;
+	background: #151515;
+	text-align: left;
+}
+
+.projects h2 {
+	margin-bottom: 0.9rem;
+	font-size: 1.2rem;
+	font-weight: 600;
+}
+
+.projects-list {
+	display: grid;
+	gap: 1rem;
+	line-height: 1.5;
+}
+
+.projects-list h3 {
+	font-weight: 600;
+}
+
+.projects-list a {
+	color: inherit;
+	text-underline-offset: 0.2em;
+}
+
+@media (min-width: 576px) {
+	.projects-list {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
 .devto {
 	margin-bottom: -0.20rem;
 }
